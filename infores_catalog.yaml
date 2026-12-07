@@ -2312,6 +2312,18 @@ information_resources:
     consumed_by:
       - infores:molepro
   - status: released
+    name: CURE ID
+    id: infores:cureid
+    xref:
+      - https://cure.ncats.io/
+      - https://opendata.ncats.nih.gov/public/cureid/
+    description: >-
+      FDA and NIH platform for sharing de-identified clinical case reports about novel
+      uses of existing medications, including reported treatment outcomes, adverse
+      events, and related observations.
+    knowledge_level: observation
+    agent_type: manual_agent
+  - status: released
     name: DailyMed
     id: infores:dailymed
     xref:
