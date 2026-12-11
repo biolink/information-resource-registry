@@ -3894,7 +3894,8 @@ information_resources:
       which is maintained by the University of North Carolina at Chapel Hill under the direction of Bryan Roth's group. 
       The PDSP Ki Database is a curated repository of experimentally measured Ki (inhibition constant) values
       for drugs and other compounds against receptors, transporters, ion channels, and enzymes.
-    url: https://pdsp.unc.edu/
+    xref:
+      - https://pdsp.unc.edu/
     knowledge_level: observation
     agent_type: manual_agent
   - status: released
@@ -6065,7 +6066,8 @@ information_resources:
       BindingDb data contributed by the Taylor Research Group at the University of California, San Diego (UCSD),
       headed by (Emeritus) Professor Palmer Taylor, a well-known pharmacologist whose research focused heavily
       on cholinesterases, nicotinic acetylcholine receptors, and related drug-target interactions.
-    url: https://profiles.ucsd.edu/palmer.taylor
+    xref:
+      - https://profiles.ucsd.edu/palmer.taylor
     knowledge_level: observation
     agent_type: manual_agent
   - status: released
@@ -6366,7 +6368,8 @@ information_resources:
       The United States Patent and Trademark Office is the federal agency
       that grants patents, registers trademarks, and advises the Administration,
       through the Secretary of Commerce, on intellectual property policy.
-    url: https://www.uspto.gov/patents
+    xref:
+      - https://www.uspto.gov/patents
     knowledge_level: knowledge_assertion
     agent_type: manual_agent
   - status: released
