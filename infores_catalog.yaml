@@ -3887,6 +3887,20 @@ information_resources:
     knowledge_level: knowledge_assertion
     agent_type: not_provided
   - status: released
+    name: NIMH Psychoactive Drug Screening Program (PDSP) Ki Database
+    id: infores:ki-database
+    xref:
+      - https://pdsp.unc.edu/
+    description: >-
+      Binding affinity data originating from the NIMH Psychoactive Drug Screening Program
+      (PDSP) Ki Database,
+      which is maintained by the University of North Carolina at Chapel Hill under the direction
+      of Bryan Roth's group.  The PDSP Ki Database is a curated repository of experimentally
+      measured Ki (inhibition constant) values
+      for drugs and other compounds against receptors, transporters, ion channels, and enzymes.
+    knowledge_level: observation
+    agent_type: manual_agent
+  - status: released
     name: KinAce
     id: infores:kinace
     xref:
@@ -6048,6 +6062,19 @@ information_resources:
     knowledge_level: knowledge_assertion
     agent_type: not_provided
   - status: released
+    name: PTaylorLab_UCSD dataset in BindingDb
+    id: infores:taylor-research-group-ucsd
+    xref:
+      - https://profiles.ucsd.edu/palmer.taylor
+    description: >-
+      BindingDb data contributed by the Taylor Research Group at the University of California,
+      San Diego (UCSD),
+      headed by (Emeritus) Professor Palmer Taylor, a well-known pharmacologist whose research
+      focused heavily
+      on cholinesterases, nicotinic acetylcholine receptors, and related drug-target interactions.
+    knowledge_level: observation
+    agent_type: manual_agent
+  - status: released
     name: The Cancer Genome Atlas
     id: infores:tcga
     xref:
@@ -6338,6 +6365,17 @@ information_resources:
       - https://obofoundry.org/ontology/upheno.html
     knowledge_level: knowledge_assertion
     agent_type: not_provided
+  - status: released
+    name: US Patent and Trademark Office Patents
+    id: infores:uspto-patent
+    xref:
+      - https://www.uspto.gov/patents
+    description: >-
+      The United States Patent and Trademark Office is the federal agency
+      that grants patents, registers trademarks, and advises the Administration,
+      through the Secretary of Commerce, on intellectual property policy.
+    knowledge_level: knowledge_assertion
+    agent_type: manual_agent
   - status: released
     name: Veterans Association National Drug File (VANDF) (from UMLS)
     id: infores:vandf-umls
